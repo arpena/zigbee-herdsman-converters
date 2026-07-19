@@ -1,5 +1,12 @@
 # Changelog
 
+## [26.84.1](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.84.0...v26.84.1) (2026-07-19)
+
+
+### Bug Fixes
+
+* Add Legrand 600090A white-label ([#12718](https://github.com/Koenkk/zigbee-herdsman-converters/issues/12718)) ([1c35a35](https://github.com/Koenkk/zigbee-herdsman-converters/commit/1c35a35dfe09259e9a413e14c92a550e8aaab4b7))
+
 ## [26.84.0](https://github.com/Koenkk/zigbee-herdsman-converters/compare/v26.83.0...v26.84.0) (2026-07-18)
 
 
